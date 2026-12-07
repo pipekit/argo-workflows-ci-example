@@ -23,7 +23,7 @@ spec:
         - name: modified_git_repo
           path: /container-build
     container:
-      image: gcr.io/kaniko-project/executor:debug
+      image: ghcr.io/osscontainertools/kaniko:debug
       imagePullPolicy: Always
       command: ['sh', '-c']
       args:
